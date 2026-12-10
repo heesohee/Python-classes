@@ -47,7 +47,7 @@ jupyter notebook
 |---|---|---|
 | Gapminder, Billboard, Pew, Survey 등 | `02_pandas_analysis/data/` | pandas 교재용 공개 데이터셋 |
 | lapis_korea | `02_pandas_analysis/data/` | 국내 코로나19 바이러스 변이(lineage) 기록, DataFrame 기초 실습용 |
-| KoGES 일반인 코호트 | `03_chatGPT/전달/` | 한국인유전체역학조사 기반조사 자료 + 코드북 |
+| KoGES 일반인 코호트 | `03_chatGPT/전달/` (직접 넣기) | 한국인유전체역학조사 기반조사 자료. 분양 자료라 저장소에는 없음 |
 | 성적(score_donga) | `04_statistics/data/` | 기초 통계 실습용 |
 | Cancer Transcriptome 50 genes | `04_statistics/data/` | 유전자 발현 비교·PCA 실습용 |
 

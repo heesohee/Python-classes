@@ -12,3 +12,8 @@ venv/
 
 # 노트북 실습 중 생기는 파일
 **/set_file_name.csv
+
+# KoGES 자료: 질병관리청에서 분양받은 사람만 쓸 수 있으므로 저장소에 올리지 않음
+03_chatGPT/전달/BASE_DATA*.csv
+03_chatGPT/전달/KoGES*
+03_chatGPT/data/
