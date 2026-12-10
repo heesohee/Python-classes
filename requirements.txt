@@ -1,0 +1,11 @@
+# Python-classes 실습에 필요한 패키지
+# 설치:  pip install -r requirements.txt
+jupyter
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+missingno            # 03_chatGPT: 결측치 시각화
+koreanize-matplotlib # 로컬에서 그래프 한글 깨짐 방지 (import koreanize_matplotlib)

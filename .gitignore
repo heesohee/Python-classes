@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 노트북 실습 중 생기는 파일
+**/set_file_name.csv

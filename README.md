@@ -1,144 +1,56 @@
 # Python Classes for Data Science
 
-데이터 사이언스를 위한 Python 교육 과정 자료입니다. 기초 Python부터 고급 데이터 분석까지 단계별 학습을 제공합니다.
+데이터 사이언스 입문자를 위한 Python 강의 자료입니다.
+Python 기초 → pandas 데이터 분석 → ChatGPT로 EDA → 통계 순서로 진행합니다.
 
-## 📚 교육 과정 구성
+각 폴더 = 강의 하나. 폴더마다 **강의 슬라이드(pptx) + 실습 노트북 + 데이터 + 정답**이 들어 있고,
+폴더 안 `README.md`에 무엇을 어떤 순서로 하면 되는지 적어 두었습니다.
 
-### 📁 [01_basic_python/](./01_basic_python/)
-**Python 기초 문법 및 프로그래밍**
-- 기본 문법, 데이터 타입, 제어문
-- 파일 입출력 및 문자열 처리
-- 생물정보학 기초 문제 (Rosalind 문제 포함)
-- 실습 파일 및 정답 제공
+| 순서 | 폴더 | 내용 | 실습 환경 |
+|:--:|---|---|---|
+| 1 | [01_basic_python](./01_basic_python/) | 라이브러리 불러오기, 내가 만든 모듈, 파일 입출력, 명령행 인자 | Colab 또는 로컬 |
+| 2 | [02_pandas_analysis](./02_pandas_analysis/) | DataFrame 기초, 추출, 요약·그룹화, 병합·결측치 | 로컬 Jupyter 또는 Colab |
+| 3 | [03_chatGPT](./03_chatGPT/) | ChatGPT로 분석한 결과를 직접 코드로 검증하는 EDA (KoGES 자료) | 로컬 Jupyter |
+| 4 | [04_statistics](./04_statistics/) | 기초 통계, t-검정, 유전자 발현 데이터 분석, PCA | Colab 또는 로컬 |
 
-**주요 파일:**
-- `basic_python.ipynb`: 기초 문법 실습
-- `practice/`: 다양한 연습 문제
-- `answer/`: 실습 정답
+## 빠른 시작
 
-### 📁 [02_pandas_analysis/](./02_pandas_analysis/)
-**Pandas를 활용한 데이터 분석**
-- 데이터 로딩, 탐색, 변환
-- 데이터 추출 및 필터링
-- 요약 통계 및 그룹화
-- 데이터 전처리 및 정제
+### 방법 A. Google Colab (설치 없음)
+1. 노트북(`.ipynb`)을 [Colab](https://colab.research.google.com/)에서 엽니다. (파일 → 노트북 업로드)
+2. 노트북 맨 위 **▶ 시작하기 전에** 칸을 읽고, 필요한 데이터 파일을 함께 올립니다.
 
-**주요 파일:**
-- `01_Basic.ipynb`: Pandas 기초
-- `02_Extract.ipynb`: 데이터 추출
-- `03_Summary.ipynb`: 요약 통계
-- `04_Handling.ipynb`: 데이터 처리
-- `data/`: 실습용 데이터셋
-- `answer/`: 실습 정답
-
-### 📁 [03_chatGPT/](./03_chatGPT/)
-**ChatGPT를 활용한 데이터 분석**
-- AI 도구를 활용한 효율적 분석
-- 실제 데이터셋(KoGES) 분석 실습
-- EDA(탐색적 데이터 분석) 자동화
-- 코드 생성 및 최적화
-
-**주요 파일:**
-- `부트캠프_EDA.ipynb`: 실제 데이터 EDA 실습
-- `data/`: KoGES 데이터 및 분석 결과
-- `전달/`: 교육 자료 및 데이터
-
-### 📁 [04_statistics/](./04_statistics/)
-**통계 분석 및 생물정보학 응용**
-- 기초 통계 개념 및 검정
-- 유전자 발현 데이터 분석
-- 가설 검정 및 p-value 해석
-- 생물학적 데이터 통계 처리
-
-**주요 파일:**
-- `practice-1-2_basic.ipynb`: 기초 통계 실습
-- `practice-1-2_gene.ipynb`: 유전자 데이터 분석
-- `data/`: 통계 분석용 데이터
-
-## 🎯 학습 목표
-
-### 초급 (01_basic_python)
-- Python 기본 문법 숙달
-- 파일 처리 및 문자열 조작
-- 기초 알고리즘 구현
-
-### 중급 (02_pandas_analysis)
-- 데이터 분석 라이브러리 활용
-- 실제 데이터셋 처리 경험
-- 데이터 시각화 기초
-
-### 고급 (03_chatGPT, 04_statistics)
-- AI 도구 활용 데이터 분석
-- 통계적 추론 및 검정
-- 생물정보학 데이터 분석
-
-## 🛠️ 필요 패키지
-
-```python
-# 기본 패키지
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
-
-# 통계 분석
-import scipy.stats as stats
-from scipy import stats
-
-# 시각화
-import plotly.express as px
-import plotly.graph_objects as go
-
-# 한글 폰트 (선택사항)
-from koreanize_matplotlib import *
-```
-
-## 📖 사용 방법
-
-### 1. 순차적 학습
+### 방법 B. 내 컴퓨터 (로컬 Jupyter)
 ```bash
-# 1단계: Python 기초
-cd 01_basic_python/
-jupyter notebook basic_python.ipynb
-
-# 2단계: 데이터 분석
-cd ../02_pandas_analysis/
-jupyter notebook 01_Basic.ipynb
-
-# 3단계: 고급 분석
-cd ../03_chatGPT/
-jupyter notebook 부트캠프_EDA.ipynb
+git clone git@github.com:heesohee/Python-classes.git
+cd Python-classes
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook
 ```
+**노트북은 그 노트북이 들어 있는 폴더에서 엽니다.** 데이터 경로가 모두 노트북 위치 기준(`./data/...`)이기 때문입니다.
 
-### 2. 특정 주제 학습
-- 통계 분석만: `04_statistics/`
-- 데이터 처리만: `02_pandas_analysis/`
-- AI 활용: `03_chatGPT/`
+## 폴더 공통 규칙
 
-## 📊 실습 데이터
+| 이름 | 뜻 |
+|---|---|
+| `*.pptx` | 강의 슬라이드 |
+| `*.ipynb` (폴더 바로 아래) | 실습 노트북 (빈칸을 채우며 진행) |
+| `answer/` | 실습 노트북의 정답 |
+| `data/` | 실습 데이터 |
+| `practice/` | 터미널에서 실행하는 연습용 `.py` 파일 |
 
-### 포함된 데이터셋
-- **Gapminder**: 국가별 경제/인구 데이터
-- **Billboard**: 음악 차트 데이터
-- **KoGES**: 한국인 유전체 역학조사 데이터
-- **Cancer Transcriptome**: 암 전사체 데이터
-- **Survey Data**: 설문조사 데이터
+각 노트북 맨 위에는 **▶ 시작하기 전에** 칸이 있어서, 어떤 파일이 필요하고 어디서 실행해야 하는지 알려 줍니다.
 
-## 🎓 교육 자료
+## 실습 데이터
 
-각 디렉토리에는 PowerPoint 강의 자료가 포함되어 있습니다:
-- `basic_python_v1.0.pptx`
-- `pandas_analysis_v1.0.pptx`
-- `chatGPT-part1-1.pptx`, `chatGPT-part1-2.pptx`, `chatGPT-part2.pptx`
-- `statistics_v1.0.pptx`
+| 데이터 | 위치 | 설명 |
+|---|---|---|
+| Gapminder, Billboard, Pew, Survey 등 | `02_pandas_analysis/data/` | pandas 교재용 공개 데이터셋 |
+| lapis_korea | `02_pandas_analysis/data/` | 국내 코로나19 바이러스 변이(lineage) 기록, DataFrame 기초 실습용 |
+| KoGES 일반인 코호트 | `03_chatGPT/전달/` | 한국인유전체역학조사 기반조사 자료 + 코드북 |
+| 성적(score_donga) | `04_statistics/data/` | 기초 통계 실습용 |
+| Cancer Transcriptome 50 genes | `04_statistics/data/` | 유전자 발현 비교·PCA 실습용 |
 
-## 💡 특징
+## 라이선스
 
-- **실습 중심**: 이론보다 실제 코딩 경험 강조
-- **정답 제공**: 모든 실습에 대한 해답 포함
-- **실제 데이터**: 생물정보학 및 실제 연구 데이터 활용
-- **AI 도구 활용**: 최신 AI 도구를 활용한 효율적 분석 방법 제시
-
-## 📝 라이선스
-
-이 프로젝트는 MIT 라이선스 하에 배포됩니다. 자세한 내용은 [LICENSE](./LICENSE) 파일을 참조하세요.
+MIT 라이선스. 자세한 내용은 [LICENSE](./LICENSE)를 보세요.
