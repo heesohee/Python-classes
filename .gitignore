@@ -17,3 +17,6 @@ venv/
 03_chatGPT/전달/BASE_DATA*.csv
 03_chatGPT/전달/KoGES*
 03_chatGPT/data/
+
+# 강의 슬라이드: 회사 저작권 자료라 저장소에 올리지 않음
+*.pptx

@@ -4,7 +4,7 @@ pandas로 데이터를 불러오고, 원하는 부분을 꺼내고, 요약하고
 
 ## 진행 순서
 
-슬라이드 `pandas_analysis_v1.0.pptx`와 함께 노트북을 번호 순서대로 진행합니다.
+노트북을 번호 순서대로 진행합니다.
 노트북의 빈칸을 채우고, 막히면 `answer/`의 같은 이름 노트북을 봅니다.
 
 | 순서 | 실습 노트북 | 정답 | 내용 | 데이터 |
@@ -26,7 +26,6 @@ pandas로 데이터를 불러오고, 원하는 부분을 꺼내고, 요약하고
 
 ```
 02_pandas_analysis/
-├── pandas_analysis_v1.0.pptx   강의 슬라이드
 ├── 01_Basic.ipynb ~ 04_Handling.ipynb   실습 노트북 (빈칸)
 ├── answer/                     정답 노트북
 └── data/                       실습 데이터 (csv, tsv)

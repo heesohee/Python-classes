@@ -9,14 +9,13 @@ ChatGPT에게 분석을 맡겨 보고, 그 결과가 맞는지 **직접 pandas �
 
 ## 진행 순서
 
-1. **슬라이드** 순서대로 봅니다.
-   - `chatGPT-part1-1.pptx` → `chatGPT-part1-2.pptx` → `chatGPT-part2.pptx`
+1. **강의** 거대언어모델과 ChatGPT 활용법, 의료 데이터 분석 흐름을 설명합니다. (슬라이드는 저장소에 없음)
 2. **원본 데이터 살펴보기** `전달/` 폴더 (분양받은 파일을 넣어 둔 곳)
    - `BASE_DATA1.csv`: 대상자 기본 정보 (성별, 나이, 소득, 결혼 등)
    - `BASE_DATA2.csv`: 병력·가족력(고혈압, 당뇨 등)과 음주 등 생활습관
    - `BASE_DATA3.csv`: 신체 계측(혈압, 키, 몸무게, BMI)과 혈액 검사
    - 변수 뜻은 `KoGES ... 코드북(ver3.9)_202401.xlsx`에서 찾습니다.
-3. **ChatGPT에게 분석 시키기** 슬라이드의 프롬프트로 ChatGPT에 데이터를 올려 병합·전처리·BMI 분류를 시킵니다.
+3. **ChatGPT에게 분석 시키기** ChatGPT에 데이터를 올려 병합·전처리·BMI 분류를 시킵니다.
    결과 csv는 `data/`에 저장해 두고 비교에 씁니다.
 4. **직접 검증하기** `부트캠프_EDA.ipynb`를 실행하며 같은 과정을 코드로 해 보고 ChatGPT 결과와 비교합니다.
    - 데이터 로드 → 정제 → 병합·변수 선정·이상치·결측치 처리 → 단변량/다변량 EDA
@@ -48,7 +47,6 @@ jupyter notebook 부트캠프_EDA.ipynb
 
 ```
 03_chatGPT/
-├── chatGPT-part1-1.pptx, chatGPT-part1-2.pptx, chatGPT-part2.pptx   강의 슬라이드
 ├── 부트캠프_EDA.ipynb          검증용 EDA 노트북 (출력 지운 상태)
 ├── 전달/                       분양받은 원본 데이터 + 코드북을 넣는 곳 (저장소에는 whl만 있음)
 └── data/                       ChatGPT 분석 결과 (저장소에는 없음)

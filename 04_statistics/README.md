@@ -4,12 +4,11 @@ pandas로 몸을 푼 뒤, 성적 데이터와 유전자 발현 데이터로 기�
 
 ## 진행 순서
 
-1. **슬라이드** `statistics_v1.0.pptx`로 개념을 봅니다.
-2. **`practice-1-2_basic.ipynb`** 기초 통계
+1. **`practice-1-2_basic.ipynb`** 기초 통계
    - pandas 몸풀기: DataFrame 만들기, 파일 읽기, 선택, 결측치, 그룹화
    - 성적 데이터 분석: 1반·2반 점수 비교, 과목별 상관도
    - 데이터: `data/score_donga.csv`, `data/score_donga_nona_filled.csv` (결측치를 채운 버전)
-3. **`practice-1-2_gene.ipynb`** 유전자 발현 데이터 분석
+2. **`practice-1-2_gene.ipynb`** 유전자 발현 데이터 분석
    - 샘플별 평균, Control vs Treat 비교, 유전자별 t-검정, 시각화, 상관도와 PCA
    - 데이터: `data/cancer_transcriptome_50genes.csv` (유전자 50개 × Control 5, Treat 5)
 
@@ -29,7 +28,6 @@ pandas로 몸을 푼 뒤, 성적 데이터와 유전자 발현 데이터로 기�
 
 ```
 04_statistics/
-├── statistics_v1.0.pptx        강의 슬라이드
 ├── practice-1-2_basic.ipynb    기초 통계 실습
 ├── practice-1-2_gene.ipynb     유전자 발현 데이터 실습
 └── data/                       실습 데이터

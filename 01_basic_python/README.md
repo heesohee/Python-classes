@@ -4,17 +4,16 @@
 
 ## 진행 순서
 
-1. **슬라이드** `basic_python_v1.0.pptx`를 보며 개념을 익힙니다.
-2. **노트북** `basic_python.ipynb`의 빈칸을 채웁니다.
+1. **노트북** `basic_python.ipynb`의 빈칸을 채웁니다.
    - 외부 라이브러리(pandas, matplotlib, sklearn) → 내장 라이브러리(math, os) → 내장 함수 → 내가 만든 모듈
    - 마지막 부분에서 `calculation.py`, `lunch_menu.py`를 불러옵니다.
    - 정답: `answer/Answer_basic_python.ipynb`
-3. **모듈 만들기** `calculation.py`의 `TODO` 4곳을 채워 곱하기·나누기를 완성합니다.
+2. **모듈 만들기** `calculation.py`의 `TODO` 4곳을 채워 곱하기·나누기를 완성합니다.
    ```bash
    python calculation.py        # 숫자 두 개와 연산자를 입력
    ```
    정답: `calculation_orig.py`
-4. **파일 입출력·명령행 인자** `practice/` 폴더로 이동해 아래 순서대로 실행해 봅니다.
+3. **파일 입출력·명령행 인자** `practice/` 폴더로 이동해 아래 순서대로 실행해 봅니다.
 
 ## practice/ 실행 순서
 
@@ -38,7 +37,6 @@
 
 ```
 01_basic_python/
-├── basic_python_v1.0.pptx      강의 슬라이드
 ├── basic_python.ipynb          실습 노트북 (빈칸)
 ├── answer/
 │   └── Answer_basic_python.ipynb   정답 노트북
